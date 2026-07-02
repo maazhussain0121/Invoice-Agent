@@ -1,0 +1,20 @@
+[project]
+name = "invoice-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "fastapi",
+    "python-dotenv",
+    "langchain-openai",
+    "uvicorn",
+    "openai",
+    "python-multipart>=0.0.32",
+    "psycopg2",
+    "Pandas",
+    "openpyxl"
+]

@@ -21,3 +21,16 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+
+
+.env
+db_testn.py
+input.json
+output.json
+test.py
+uv.lock
+dataset/
+.venv/
+.agents/
+.uv-cache
+__pycache__
